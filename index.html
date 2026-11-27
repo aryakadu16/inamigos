@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kaivalya Vidya Niketan (KVN) | CBSE School, Lonavala</title>
+<meta name="description" content="Kaivalya Vidya Niketan, Lonavala: holistic, values-based education at the foothills of Valvan, run by Kaivalyadhama.">
+<meta property="og:title" content="Kaivalya Vidya Niketan, Lonavala">
+<meta property="og:description" content="Where learning builds character and dreams take flight.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23183653'/%3E%3Ctext x='32' y='42' font-size='26' text-anchor='middle' fill='%23D5A94D' font-family='serif' font-weight='700'%3EKVN%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+/* ===== Tokens ===== */
+:root{--ivory:#F8F7F2;--white:#fff;--navy:#183653;--blue:#315D7A;--gold:#D5A94D;--soft:#EAF0F4;--text:#263746;--text2:#63717C;--line:#E2E5E6;
+--serif:'Playfair Display',Georgia,serif;--sans:'DM Sans',system-ui,sans-serif;--r:14px;--sh:0 10px 30px rgba(24,54,83,.10);--wrap:1200px}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;font-family:var(--sans);color:var(--text);background:var(--ivory);line-height:1.7;font-size:1.0625rem;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:var(--blue)}
+h1,h2,h3{font-family:var(--serif);color:var(--navy);line-height:1.15;margin:0 0 .6em}
+h1{font-size:clamp(2.2rem,5.4vw,4.2rem);font-weight:700}
+h2{font-size:clamp(1.8rem,3.6vw,2.8rem)}
+h3{font-size:clamp(1.2rem,2vw,1.45rem)}
+p{margin:0 0 1em}
+.wrap{width:min(100% - 2.5rem,var(--wrap));margin-inline:auto}
+section{padding:clamp(3.5rem,8vw,6.5rem) 0}
+.eyebrow{display:inline-flex;gap:.6rem;align-items:center;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--blue);margin-bottom:1rem}
+.eyebrow::before{content:"";width:34px;height:2px;background:var(--gold)}
+.lead{color:var(--text2);font-size:1.12rem;max-width:62ch}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:48px;padding:.75rem 1.5rem;border-radius:999px;font:700 .98rem var(--sans);text-decoration:none;border:2px solid transparent;cursor:pointer;transition:.25s}
+.btn-primary{background:var(--navy);color:#fff}.btn-primary:hover{background:var(--blue)}
+.btn-gold{background:var(--gold);color:var(--navy)}.btn-gold:hover{background:#e3bb67}
+.btn-ghost{border-color:var(--navy);color:var(--navy);background:transparent}.btn-ghost:hover{background:var(--navy);color:#fff}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}.reveal.in{opacity:1;transform:none}
+/* ===== Announcement + header ===== */
+.announce{background:var(--navy);color:#fff;text-align:center;font-size:.9rem;padding:.5rem 1rem}
+.announce a{color:#fff;text-decoration:none;font-weight:700}.announce span{color:var(--gold)}
+header{position:sticky;top:0;z-index:60;background:rgba(248,247,242,.96);border-bottom:1px solid var(--line);transition:box-shadow .3s}
+header.stuck{box-shadow:var(--sh)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:72px}
+.brand{display:flex;align-items:center;gap:.7rem;text-decoration:none}
+.logo{width:46px;height:46px;border-radius:12px;background:var(--navy);color:var(--gold);display:grid;place-items:center;font:700 1.05rem var(--serif);border-bottom:3px solid var(--gold)}
+.brand b{display:block;font:600 1.05rem/1.1 var(--serif);color:var(--navy)}.brand small{color:var(--text2);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase}
+.menu{display:flex;align-items:center;gap:1.4rem}
+.menu a.lnk{color:var(--text);text-decoration:none;font-weight:500;font-size:.96rem;padding:.3rem 0;border-bottom:2px solid transparent}
+.menu a.lnk:hover,.menu a.lnk.active{color:var(--navy);border-color:var(--gold)}
+.burger{display:none;width:48px;height:48px;border:1px solid var(--line);background:#fff;border-radius:12px;cursor:pointer;padding:0}
+.burger span{display:block;width:22px;height:2px;background:var(--navy);margin:5px auto;transition:.3s}
+.burger[aria-expanded=true] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger[aria-expanded=true] span:nth-child(2){opacity:0}
+.burger[aria-expanded=true] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.scrim{position:fixed;inset:0;background:rgba(24,54,83,.45);opacity:0;pointer-events:none;transition:.3s;z-index:55}
+.scrim.on{opacity:1;pointer-events:auto}
+@media(max-width:980px){
+.burger{display:block}
+.menu{position:fixed;top:0;right:0;height:100dvh;width:min(82vw,340px);background:#fff;flex-direction:column;align-items:flex-start;padding:5.5rem 1.5rem 2rem;gap:.4rem;transform:translateX(105%);transition:transform .35s;z-index:70;box-shadow:-10px 0 30px rgba(0,0,0,.15);visibility:hidden}
+.menu.open{transform:none;visibility:visible}
+.menu a.lnk{width:100%;padding:.8rem 0;font-size:1.1rem;border-bottom:1px solid var(--line)}
+.burger{position:relative;z-index:70}}
+/* ===== Hero ===== */
+.hero{padding:clamp(2rem,5vw,4rem) 0 clamp(3rem,6vw,5rem);position:relative}
+.hero-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(1.5rem,4vw,4rem);align-items:center}
+.hero h1 em{font-style:italic;color:var(--blue)}
+.hero .rule{width:70px;height:4px;background:var(--gold);border-radius:4px;margin:1.4rem 0}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.slider{position:relative;border-radius:200px 200px var(--r) var(--r);overflow:hidden;aspect-ratio:4/5;box-shadow:var(--sh);background:var(--soft)}
+.slide{position:absolute;inset:0;opacity:0;transition:opacity 1s}.slide.on{opacity:1}
+.slide img{width:100%;height:100%;object-fit:cover}
+.slide figcaption{position:absolute;left:0;right:0;bottom:0;padding:3rem 1.2rem 1rem;color:#fff;background:linear-gradient(transparent,rgba(24,54,83,.92));font-size:.9rem}
+.sl-ctl{position:absolute;z-index:3;bottom:.9rem;right:.9rem;display:flex;gap:.5rem}
+.sl-ctl button{width:44px;height:44px;border-radius:50%;border:0;background:#fff;color:var(--navy);font-size:1.2rem;cursor:pointer}
+.sl-ctl button:hover{background:var(--gold)}
+.scroll-ind{margin-top:2rem;display:flex;align-items:center;gap:.7rem;color:var(--text2);font-size:.82rem;letter-spacing:.12em;text-transform:uppercase}
+.scroll-ind i{width:22px;height:36px;border:2px solid var(--blue);border-radius:12px;position:relative}
+.scroll-ind i::after{content:"";position:absolute;left:50%;top:6px;width:4px;height:7px;margin-left:-2px;background:var(--gold);border-radius:2px;animation:dot 1.6s infinite}
+@keyframes dot{50%{transform:translateY(10px);opacity:.3}}
+@media(max-width:860px){.hero-grid{grid-template-columns:1fr}.slider{aspect-ratio:4/3;border-radius:var(--r)}}
+/* ===== About ===== */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,5rem);align-items:center}
+.photo-stack{position:relative;padding:0 0 3rem}
+.photo-stack .a{border-radius:var(--r);aspect-ratio:4/5;width:78%;object-fit:cover;box-shadow:var(--sh)}
+.photo-stack .b{position:absolute;right:0;bottom:0;width:52%;aspect-ratio:1;object-fit:cover;border-radius:var(--r);border:8px solid var(--ivory);box-shadow:var(--sh)}
+.ticks{list-style:none;padding:0;margin:1.2rem 0 1.6rem;display:grid;gap:.6rem}
+.ticks li{padding-left:1.8rem;position:relative}
+.ticks li::before{content:"";position:absolute;left:0;top:.55em;width:10px;height:10px;background:var(--gold);transform:rotate(45deg)}
+.note{font-size:.82rem;color:var(--text2)}
+@media(max-width:860px){.two{grid-template-columns:1fr}}
+/* ===== Vision & mission ===== */
+.vm{background:var(--navy);color:#fff}
+.vm h2,.vm h3{color:#fff}.vm .eyebrow{color:var(--gold)}
+.vision{font:italic 500 clamp(1.4rem,3vw,2.2rem)/1.4 var(--serif);max-width:26ch;margin:0 0 3rem;color:#fff}
+.mission{display:grid;grid-template-columns:repeat(5,1fr);gap:1px;background:rgba(255,255,255,.2);border-radius:var(--r);overflow:hidden}
+.mission li{list-style:none;background:var(--navy);padding:1.6rem 1.2rem;transition:background .3s}
+.mission li:hover{background:#21476b}
+.mission svg{width:38px;height:38px;stroke:var(--gold);fill:none;stroke-width:1.6;margin-bottom:.8rem}
+.mission p{margin:0;font-weight:500;color:#fff}
+.mission ul{display:contents;padding:0}
+@media(max-width:980px){.mission{grid-template-columns:repeat(2,1fr)}.mission li:last-child{grid-column:1/-1}}
+@media(max-width:520px){.mission{grid-template-columns:1fr}}
+/* ===== Academics ===== */
+.stages{margin-top:2.5rem;display:grid;gap:1.2rem}
+.stage{display:grid;grid-template-columns:90px 1fr 1fr;gap:1.5rem;align-items:center;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:1.2rem;transition:.3s}
+.stage:hover{box-shadow:var(--sh);transform:translateX(6px)}
+.stage .n{font:700 3rem var(--serif);color:var(--gold);line-height:1;text-align:center}
+.stage img{border-radius:10px;aspect-ratio:16/9;object-fit:cover;width:100%}
+.stage h3{margin-bottom:.3em}.stage p{margin:0;color:var(--text2)}
+.pills{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:2rem}
+.pills span{background:var(--soft);color:var(--navy);padding:.5rem 1rem;border-radius:999px;font-weight:500;font-size:.92rem}
+@media(max-width:800px){.stage{grid-template-columns:1fr}.stage .n{text-align:left;font-size:2.2rem}.stage:hover{transform:none}}
+/* ===== Facilities ===== */
+.fac{background:var(--soft)}
+.fac-grid{margin-top:2.5rem;display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:240px;gap:1rem}
+.f{position:relative;border-radius:var(--r);overflow:hidden;background:var(--navy)}
+.f:nth-child(1){grid-column:span 2;grid-row:span 2}.f:nth-child(4){grid-column:span 2}.f:nth-child(7){grid-column:span 2}
+.f img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.f:hover img,.f:focus-within img{transform:scale(1.07)}
+.f .cap{position:absolute;inset:auto 0 0;padding:3.5rem 1.2rem 1.1rem;background:linear-gradient(transparent,rgba(24,54,83,.95) 55%);color:#fff}
+.f h3{color:#fff;margin:0 0 .2em;font-size:1.25rem}.f p{margin:0;font-size:.92rem;max-height:0;opacity:0;overflow:hidden;transition:.4s}
+.f:hover p,.f:focus-within p,.f:first-child p{max-height:7em;opacity:1}
+.f{outline-offset:-3px}
+@media(max-width:980px){.fac-grid{grid-template-columns:repeat(2,1fr)}.f:nth-child(1){grid-column:span 2}}
+@media(max-width:560px){.fac-grid{grid-template-columns:1fr;grid-auto-rows:260px}.f:nth-child(n){grid-column:auto;grid-row:auto}.f p{max-height:7em;opacity:1}}
+/* ===== Why ===== */
+.why-grid{display:grid;grid-template-columns:5fr 6fr;gap:clamp(2rem,5vw,4rem);align-items:start}
+.why-img{position:sticky;top:100px;border-radius:var(--r);overflow:hidden;aspect-ratio:4/5;box-shadow:var(--sh)}
+.why-img img{width:100%;height:100%;object-fit:cover}
+.why-list{display:grid;gap:0;margin-top:1.5rem}
+.why-list div{padding:1.1rem 0;border-top:1px solid var(--line);display:grid;grid-template-columns:44px 1fr;gap:1rem}
+.why-list div:last-child{border-bottom:1px solid var(--line)}
+.why-list b{font:700 1.3rem var(--serif);color:var(--gold)}.why-list h3{margin:0 0 .2em;font-size:1.15rem}.why-list p{margin:0;color:var(--text2);font-size:.98rem}
+@media(max-width:860px){.why-grid{grid-template-columns:1fr}.why-img{position:static;aspect-ratio:16/10}}
+/* ===== Gallery ===== */
+.gal{background:var(--white)}
+.filters{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.8rem 0}
+.filters button{min-height:44px;padding:.5rem 1.2rem;border-radius:999px;border:1.5px solid var(--line);background:var(--ivory);color:var(--navy);font:500 .95rem var(--sans);cursor:pointer;transition:.2s}
+.filters button:hover{border-color:var(--navy)}
+.filters button[aria-pressed=true]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.masonry{columns:3 260px;column-gap:1rem}
+.g{break-inside:avoid;margin:0 0 1rem;border-radius:12px;overflow:hidden;position:relative;display:block;width:100%;padding:0;border:0;background:var(--soft);cursor:zoom-in}
+.g img{width:100%;object-fit:cover;transition:transform .5s}
+.g.t img{aspect-ratio:3/4}.g.w img{aspect-ratio:4/3}.g.s img{aspect-ratio:1}
+.g:hover img{transform:scale(1.05)}
+.g span{position:absolute;left:.7rem;bottom:.7rem;background:#fff;color:var(--navy);font-size:.78rem;font-weight:700;padding:.2rem .7rem;border-radius:999px}
+.g[hidden]{display:none}
+.lb{position:fixed;inset:0;background:rgba(14,30,46,.95);z-index:100;display:none;align-items:center;justify-content:center;padding:3.5rem 1rem}
+.lb.open{display:flex}
+.lb figure{margin:0;max-width:min(1100px,100%);text-align:center}
+.lb img{max-height:75vh;margin:auto;border-radius:10px;object-fit:contain}
+.lb figcaption{color:#fff;margin-top:.8rem;font-size:.95rem}
+.lb button{position:absolute;width:48px;height:48px;border-radius:50%;border:0;background:#fff;color:var(--navy);font-size:1.4rem;cursor:pointer}
+.lb .x{top:1rem;right:1rem}.lb .pv{left:1rem;top:50%}.lb .nx{right:1rem;top:50%}
+@media(max-width:560px){.lb .pv,.lb .nx{top:auto;bottom:1rem}}
+/* ===== Admissions ===== */
+.adm-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(2rem,5vw,4rem);align-items:start}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:clamp(1.3rem,3vw,2.2rem);box-shadow:var(--sh)}
+.fld{margin-bottom:1rem}.fld label{display:block;font-weight:700;font-size:.9rem;color:var(--navy);margin-bottom:.3rem}
+.fld input,.fld select,.fld textarea{width:100%;font:inherit;padding:.8rem 1rem;border:1.5px solid #c9d0d4;border-radius:10px;background:#fff;color:var(--text)}
+.fld input:focus,.fld select:focus,.fld textarea:focus{outline:3px solid rgba(213,169,77,.5);border-color:var(--navy)}
+.fld .err{display:none;color:#a12626;font-size:.85rem;margin-top:.3rem}
+.fld.bad .err{display:block}.fld.bad input,.fld.bad select,.fld.bad textarea{border-color:#a12626}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:0 1rem}
+@media(max-width:560px){.row2{grid-template-columns:1fr}}
+.ok{display:none;background:#eaf4ea;border:1px solid #9cc79c;color:#1f4d1f;padding:1rem;border-radius:10px;margin-top:1rem;font-size:.95rem}
+.ok.on{display:block}
+.faq{margin-top:2rem}
+.faq h3{font-size:1.2rem}
+.qa{border-top:1px solid var(--line)}.qa:last-child{border-bottom:1px solid var(--line)}
+.qa button{width:100%;background:none;border:0;text-align:left;font:700 1rem var(--sans);color:var(--navy);padding:1rem 2.5rem 1rem 0;position:relative;cursor:pointer;min-height:48px}
+.qa button::after{content:"+";position:absolute;right:.4rem;top:.7rem;font-size:1.5rem;color:var(--gold);transition:.3s}
+.qa button[aria-expanded=true]::after{transform:rotate(45deg)}
+.qa .ans{display:grid;grid-template-rows:0fr;transition:grid-template-rows .35s}
+.qa .ans>div{overflow:hidden}.qa .ans p{padding-bottom:1rem;margin:0;color:var(--text2)}
+.qa button[aria-expanded=true]+.ans{grid-template-rows:1fr}
+@media(max-width:900px){.adm-grid{grid-template-columns:1fr}}
+/* ===== News ===== */
+.news{background:var(--soft)}
+.news-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.2rem;margin-top:2.2rem}
+.nw{background:#fff;border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;border:1px solid var(--line)}
+.nw img{aspect-ratio:16/10;width:100%;object-fit:cover}
+.nw div{padding:1.3rem;display:flex;flex-direction:column;flex:1}
+.tag{font-size:.74rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--text2);background:var(--soft);padding:.2rem .6rem;border-radius:6px;align-self:flex-start;margin-bottom:.6rem}
+.nw p{color:var(--text2);font-size:.96rem}
+.more{background:none;border:0;padding:0;font:700 .95rem var(--sans);color:var(--blue);cursor:pointer;text-align:left;margin-top:auto;min-height:44px}
+.more::after{content:" →"}.more:hover{color:var(--navy)}
+.extra{display:none;font-size:.92rem}.extra.on{display:block}
+@media(max-width:900px){.news-grid{grid-template-columns:1fr}}
+/* ===== Contact ===== */
+.contact-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(2rem,5vw,4rem)}
+.info{list-style:none;padding:0;margin:1.5rem 0}
+.info li{padding:.9rem 0;border-bottom:1px solid var(--line)}.info b{display:block;font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;color:var(--text2)}
+.map{border:0;width:100%;height:260px;border-radius:var(--r);margin-top:1rem;background:var(--soft)}
+@media(max-width:900px){.contact-grid{grid-template-columns:1fr}}
+/* ===== Footer ===== */
+footer{background:var(--navy);color:#fff;padding:4rem 0 1.5rem}
+.foot{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.3fr;gap:2.2rem}
+footer h3{color:var(--gold);font:700 .85rem var(--sans);letter-spacing:.14em;text-transform:uppercase;margin-bottom:1rem}
+footer p,footer li,footer a{color:#fff}footer p{opacity:.9;font-size:.95rem}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem}
+footer a{text-decoration:none;opacity:.92}footer a:hover{color:var(--gold);opacity:1}
+footer .brand b{color:#fff}footer .brand small{color:#cdd8e0}
+.copy{border-top:1px solid rgba(255,255,255,.2);margin-top:2.5rem;padding-top:1.2rem;font-size:.85rem;opacity:.85}
+@media(max-width:860px){.foot{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.foot{grid-template-columns:1fr}}
+#top{position:fixed;right:1rem;bottom:1rem;width:48px;height:48px;border-radius:50%;border:0;background:var(--gold);color:var(--navy);font-size:1.3rem;font-weight:700;cursor:pointer;box-shadow:var(--sh);opacity:0;pointer-events:none;transition:.3s;z-index:40}
+#top.on{opacity:1;pointer-events:auto}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<div class="announce">Admissions Open – Academic Session 2026–27 <a href="#admissions"><span>→</span></a> <a href="#admissions" class="sr" style="margin-left:.3rem">Apply</a></div>
+
+<header id="hdr">
+<div class="wrap nav">
+  <a class="brand" href="#home" aria-label="Kaivalya Vidya Niketan home"><span class="logo" aria-hidden="true">KVN</span><span><b>Kaivalya Vidya Niketan</b><small>Lonavala · Kaivalyadhama</small></span></a>
+  <button class="burger" id="burger" aria-expanded="false" aria-controls="menu" aria-label="Open menu"><span></span><span></span><span></span></button>
+  <nav class="menu" id="menu" aria-label="Main">
+    <a class="lnk" href="#home">Home</a><a class="lnk" href="#about">About</a><a class="lnk" href="#academics">Academics</a>
+    <a class="lnk" href="#facilities">Facilities</a><a class="lnk" href="#gallery">Gallery</a><a class="lnk" href="#admissions">Admissions</a><a class="lnk" href="#contact">Contact</a>
+    <a class="btn btn-gold" href="#admissions">Enquire Now</a>
+  </nav>
+</div>
+</header>
+<div class="scrim" id="scrim"></div>
+
+<main>
+<!-- HERO -->
+<section class="hero" id="home" style="padding-top:clamp(2rem,5vw,4rem)">
+<div class="wrap hero-grid">
+  <div>
+    <span class="eyebrow">CBSE School · Lonavala</span>
+    <h1>Where Learning Builds Character and <em>Dreams Take Flight.</em></h1>
+    <div class="rule"></div>
+    <p class="lead">At Kaivalya Vidya Niketan, we believe every child deserves the opportunity to learn, discover their potential and grow into a confident, responsible citizen.</p>
+    <div class="hero-cta"><a class="btn btn-primary" href="#about">Explore Our School</a><a class="btn btn-ghost" href="#admissions">Admission Enquiry</a></div>
+    <div class="scroll-ind"><i></i>Scroll to discover</div>
+  </div>
+  <div class="slider" id="slider" role="region" aria-roledescription="carousel" aria-label="School highlights"></div>
+</div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+<div class="wrap two">
+  <div class="photo-stack reveal" id="aboutPhotos"></div>
+  <div class="reveal">
+    <span class="eyebrow">About KVN</span>
+    <h2>An Environment Where Every Child Matters.</h2>
+    <p>Nestled at the foothills of the green hillocks of Valvan, Kaivalya Vidya Niketan grew out of the vision of the sage Swami Kuvalayananda: to bring the light of knowledge to the humblest homes. The school is run by Kaivalyadhama, Lonavala, and follows the CBSE curriculum.</p>
+    <ul class="ticks"><li>Equal educational opportunity for every child</li><li>Holistic growth: academic, physical, emotional and creative</li><li>Learning rooted in Indian values, with a global outlook</li><li>A large playground within a green campus</li></ul>
+    <a class="btn btn-ghost" href="https://www.kvn.edu.in/about-us/" target="_blank" rel="noopener">Discover Our Story</a>
+    <p class="note" style="margin-top:1rem">Photographs on this page are illustrative stock images unless stated otherwise.</p>
+  </div>
+</div>
+</section>
+
+<!-- VISION & MISSION -->
+<section class="vm" id="vision">
+<div class="wrap">
+  <span class="eyebrow">Vision &amp; Mission</span>
+  <p class="vision reveal">“To develop children into enlightened citizens of tomorrow having a global vision with Indian values.”</p>
+  <ul class="mission reveal" style="padding:0;margin:0" id="mission"></ul>
+</div>
+</section>
+
+<!-- ACADEMICS -->
+<section id="academics">
+<div class="wrap">
+  <span class="eyebrow">Academics</span>
+  <h2>Learning Beyond the Textbook.</h2>
+  <p class="lead">A CBSE-aligned programme that values understanding over memorisation, and nurtures the whole child.</p>
+  <div class="stages" id="stages"></div>
+  <div class="pills reveal"><span>Conceptual understanding</span><span>Critical thinking</span><span>Communication</span><span>Collaboration</span><span>Technology-supported learning</span></div>
+  <p class="note" style="margin-top:1rem">Classes offered and admission eligibility vary by year and sources differ; please confirm current grades with the school office.</p>
+</div>
+</section>
+
+<!-- FACILITIES -->
+<section class="fac" id="facilities">
+<div class="wrap">
+  <span class="eyebrow">Facilities</span>
+  <h2>Spaces That Inspire Discovery.</h2>
+  <div class="fac-grid" id="facGrid"></div>
+</div>
+</section>
+
+<!-- WHY -->
+<section id="why">
+<div class="wrap why-grid">
+  <div class="why-img reveal"><img src="" data-img="1503676260728-1c00da094a0b" data-w="900" alt="Children learning together in a classroom (illustrative stock photo)" loading="lazy"></div>
+  <div class="reveal">
+    <span class="eyebrow">Why KVN</span>
+    <h2>An Education Built on Values and Vision.</h2>
+    <div class="why-list" id="whyList"></div>
+  </div>
+</div>
+</section>
+
+<!-- GALLERY -->
+<section class="gal" id="gallery">
+<div class="wrap">
+  <span class="eyebrow">Campus Gallery</span>
+  <h2>Life at School, in Pictures.</h2>
+  <p class="note">Illustrative stock photography. Official campus photographs can be swapped in via the <code>IMGS</code> list in the script.</p>
+  <div class="filters" id="filters" role="group" aria-label="Filter gallery"></div>
+  <div class="masonry" id="masonry"></div>
+</div>
+</section>
+
+<!-- ADMISSIONS -->
+<section id="admissions">
+<div class="wrap adm-grid">
+  <div class="reveal">
+    <span class="eyebrow">Admissions</span>
+    <h2>Every Great Journey Begins with a First Step.</h2>
+    <p class="lead">Admissions for the 2026–27 academic session are announced as open. Dates, eligibility and fees are best confirmed directly with the school.</p>
+    <a class="btn btn-primary" href="mailto:contact@kvn.edu.in?subject=Admission%20enquiry">Email the Admissions Office</a>
+    <div class="faq">
+      <h3>Common Questions</h3>
+      <div class="qa"><button aria-expanded="false" aria-controls="a1" id="q1">Which board does KVN follow?</button><div class="ans" id="a1" role="region" aria-labelledby="q1"><div><p>The school follows the CBSE curriculum.</p></div></div></div>
+      <div class="qa"><button aria-expanded="false" aria-controls="a2" id="q2">Where is the school located?</button><div class="ans" id="a2" role="region" aria-labelledby="q2"><div><p>Kaivalyadham Ashram, Lonavala, Maharashtra – 410403, at the foothills of Valvan.</p></div></div></div>
+      <div class="qa"><button aria-expanded="false" aria-controls="a3" id="q3">How do I confirm classes and fees?</button><div class="ans" id="a3" role="region" aria-labelledby="q3"><div><p>Write to contact@kvn.edu.in or check the school's Admissions and Mandatory Disclosure pages on kvn.edu.in.</p></div></div></div>
+    </div>
+  </div>
+  <form class="card reveal" id="admForm" novalidate>
+    <h3>Admission Enquiry</h3>
+    <div class="row2">
+      <div class="fld"><label for="pn">Parent/Guardian Name</label><input id="pn" name="parent" required autocomplete="name"><div class="err">Please enter the parent or guardian name.</div></div>
+      <div class="fld"><label for="sn">Student Name</label><input id="sn" name="student" required><div class="err">Please enter the student's name.</div></div>
+    </div>
+    <div class="row2">
+      <div class="fld"><label for="ph">Contact Number</label><input id="ph" name="phone" type="tel" inputmode="tel" required autocomplete="tel" placeholder="10-digit mobile"><div class="err">Enter a valid 10-digit Indian mobile number.</div></div>
+      <div class="fld"><label for="em">Email Address</label><input id="em" name="email" type="email" required autocomplete="email"><div class="err">Enter a valid email address.</div></div>
+    </div>
+    <div class="fld"><label for="cl">Class Interested In</label>
+      <select id="cl" name="class" required><option value="">Select class</option><option>Pre-primary</option><option>Primary</option><option>Secondary</option><option>Not sure yet</option></select><div class="err">Please choose a class.</div></div>
+    <div class="fld"><label for="ms">Message (optional)</label><textarea id="ms" name="message" rows="3"></textarea></div>
+    <button class="btn btn-primary" type="submit">Prepare Enquiry Email</button>
+    <div class="ok" id="admOk" role="status"></div>
+  </form>
+</div>
+</section>
+
+<!-- NEWS -->
+<section class="news" id="news">
+<div class="wrap">
+  <span class="eyebrow">News &amp; Events</span>
+  <h2>School Updates.</h2>
+  <p class="note">Sample stories for layout only. Replace with verified announcements from the school.</p>
+  <div class="news-grid" id="newsGrid"></div>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+<div class="wrap contact-grid">
+  <div class="reveal">
+    <span class="eyebrow">Contact</span>
+    <h2>We'd Love to Hear From You.</h2>
+    <ul class="info">
+      <li><b>School</b>Kaivalya Vidya Niketan</li>
+      <li><b>Address</b>Kaivalyadham Ashram, Lonavala, Maharashtra – 410403</li>
+      <li><b>Email</b><a href="mailto:contact@kvn.edu.in">contact@kvn.edu.in</a></li>
+    </ul>
+    <a class="btn btn-primary" href="https://www.google.com/maps/dir/?api=1&destination=Kaivalyadhama+Lonavala+410403" target="_blank" rel="noopener">Get Directions</a>
+    <iframe class="map" title="Map of Kaivalyadhama, Lonavala" loading="lazy" src="https://www.google.com/maps?q=Kaivalyadhama+Lonavala+410403&output=embed"></iframe>
+  </div>
+  <form class="card reveal" id="conForm" novalidate>
+    <h3>Send a Message</h3>
+    <div class="fld"><label for="cn">Name</label><input id="cn" required autocomplete="name"><div class="err">Please enter your name.</div></div>
+    <div class="fld"><label for="ce">Email</label><input id="ce" type="email" required autocomplete="email"><div class="err">Enter a valid email address.</div></div>
+    <div class="fld"><label for="cs">Subject</label><input id="cs" required><div class="err">Please add a subject.</div></div>
+    <div class="fld"><label for="cm">Message</label><textarea id="cm" rows="4" required></textarea><div class="err">Please write a message.</div></div>
+    <button class="btn btn-primary" type="submit">Prepare Email</button>
+    <div class="ok" id="conOk" role="status"></div>
+  </form>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="wrap">
+  <div class="foot">
+    <div><a class="brand" href="#home"><span class="logo" aria-hidden="true">KVN</span><span><b>Kaivalya Vidya Niketan</b><small>Lonavala</small></span></a>
+      <p style="margin-top:1rem">A CBSE school run by Kaivalyadhama, nurturing enlightened citizens with a global vision and Indian values.</p></div>
+    <div><h3>Quick Links</h3><ul><li><a href="#about">About</a></li><li><a href="#gallery">Gallery</a></li><li><a href="#admissions">Admissions</a></li><li><a href="#contact">Contact</a></li></ul></div>
+    <div><h3>Academics</h3><ul><li><a href="#academics">Approach</a></li><li><a href="#facilities">Facilities</a></li><li><a href="#vision">Vision &amp; Mission</a></li></ul></div>
+    <div><h3>Contact</h3><ul><li>Kaivalyadham Ashram,<br>Lonavala, Maharashtra – 410403</li><li><a href="mailto:contact@kvn.edu.in">contact@kvn.edu.in</a></li><li><a href="https://www.kvn.edu.in/" target="_blank" rel="noopener">Official website: kvn.edu.in</a></li></ul></div>
+  </div>
+  <div class="copy">© <span id="yr"></span> Kaivalya Vidya Niketan. Website redesign concept; not an official release.</div>
+</div>
+</footer>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Image viewer">
+  <button class="x" aria-label="Close">✕</button><button class="pv" aria-label="Previous image">‹</button><button class="nx" aria-label="Next image">›</button>
+  <figure><img id="lbImg" alt=""><figcaption id="lbCap"></figcaption></figure>
+</div>
+<button id="top" aria-label="Back to top">↑</button>
+
+<script>
+(()=>{
+"use strict";
+const $=(s,c=document)=>c.querySelector(s),$$=(s,c=document)=>[...c.querySelectorAll(s)];
+/* ---------- Image helper with fallback (all stock = illustrative) ---------- */
+const U=(id,w)=>id.startsWith("http")?id:`https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=${w}&q=70`;
+const FB="data:image/svg+xml,"+encodeURIComponent("<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 600'><rect width='800' height='600' fill='#EAF0F4'/><text x='400' y='310' font-size='40' text-anchor='middle' fill='#315D7A' font-family='serif'>KVN</text></svg>");
+const img=(id,w,alt,cls="")=>`<img ${cls?`class="${cls}"`:""} src="${U(id,w)}" alt="${alt}" loading="lazy" width="${w}" height="${Math.round(w*.75)}">`;
+document.addEventListener("error",e=>{const t=e.target;if(t.tagName==="IMG"&&t.src!==FB){t.src=FB}},true);
+/* ---------- Data ---------- */
+const HERO=[["1503676260728-1c00da094a0b","Children learning together"],["1580582932707-520aed937b7b","A bright, engaged classroom"],["1472214103451-9374bd1c798e","Green hills of the Sahyadris"]];
+const MISSION=[["Transformative education","M12 3l9 5-9 5-9-5 9-5zM5 11v5c0 1.5 3 3 7 3s7-1.5 7-3v-5"],["Holistic development","M12 3a9 9 0 100 18 9 9 0 000-18zM12 3v18M3 12h18"],["21st-century learning skills","M4 5h16v11H4zM8 20h8M12 16v4"],["Independent and autonomous learners","M12 4v16M12 4l-5 5M12 4l5 5"],["Strong home, school and community partnerships","M3 11l9-7 9 7v9H3zM9 20v-6h6v6"]];
+const STAGES=[["01","Pre-primary","Play-based, joyful first steps that build curiosity, language and confidence.","1503454537195-1dcabb73ffb9"],["02","Primary","Foundations in literacy, numeracy and inquiry, taught through activity and conversation.","1427504494785-3a9ca7044f45"],["03","Secondary","CBSE-aligned depth in subjects, with critical thinking, communication and collaboration.","1509062522246-3755977927d7"]];
+const FAC=[
+["Library","Reading and learning spaces.","https://www.kvn.edu.in/wp-content/uploads/2024/06/Library.jpeg"],
+["Science laboratories","Hands-on science learning.","https://www.kvn.edu.in/wp-content/uploads/2024/06/Science-Lab.jpg"],
+["Computer laboratory","Digital learning and computer skills.","https://www.kvn.edu.in/wp-content/uploads/2024/06/Computer-Lab.jpg"],
+["Sports","Sports and outdoor activities.","https://www.kvn.edu.in/wp-content/uploads/2024/06/Sports.jpg"],
+["Yoga","Yoga and holistic development.","https://www.kvn.edu.in/wp-content/uploads/2024/06/yoga-1.jpg"],
+["Speaking Walls","Creative visual learning.","https://www.kvn.edu.in/wp-content/uploads/2024/06/Speaking-Walls.jpg"],
+["Music","Music and performing arts.","https://www.kvn.edu.in/wp-content/uploads/2024/08/Music.jpg"],
+["Art Education","Art and creativity.","https://www.kvn.edu.in/wp-content/uploads/2024/08/Art-Education.jpg"]
+];const WHY=[["Holistic development","Mind, body and character grow together."],["Indian values, global vision","Rooted in heritage, open to the world."],["Technology-enabled learning","Digital tools that support, not replace, good teaching."],["Independent thinking","Learners who ask questions and own their progress."],["Creativity and innovation","Space for art, music, making and ideas."],["Physical and intellectual growth","Sport, play and academics in balance."],["School and community partnership","Parents, teachers and community learning as one."]];
+
+const IMGS=[
+["Learning Spaces","w","https://www.kvn.edu.in/wp-content/uploads/2024/06/Library.jpeg","KVN library and reading space"],
+["Learning Spaces","t","https://www.kvn.edu.in/wp-content/uploads/2024/06/Science-Lab.jpg","Students learning in the science laboratory"],
+["Sports","s","https://www.kvn.edu.in/wp-content/uploads/2024/06/Sports.jpg","KVN sports activities"],
+["Activities","w","https://www.kvn.edu.in/wp-content/uploads/2024/06/Speaking-Walls.jpg","Creative speaking walls"],
+["Learning Spaces","t","https://www.kvn.edu.in/wp-content/uploads/2024/06/Computer-Lab.jpg","Computer laboratory"],
+["Activities","s","https://www.kvn.edu.in/wp-content/uploads/2024/06/yoga-1.jpg","Yoga and wellness activities"],
+["Activities","w","https://www.kvn.edu.in/wp-content/uploads/2024/08/Music.jpg","Music and performing arts"],
+["Activities","t","https://www.kvn.edu.in/wp-content/uploads/2024/08/Art-Education.jpg","Art education at KVN"]
+];
+const NEWS=[["Annual Day (sample)","A sample story about a cultural evening featuring students in music, dance and drama.","1511671782779-c97d3d27a1d4"],["Science Exhibition (sample)","A sample story about students presenting working models and experiments.","1532094349884-543bc11b234d"],["Sports Day (sample)","A sample story about races, team games and sportsmanship on the playground.","1461896836934-ffe607ba8211"]];
+/* ---------- Render ---------- */
+$("#slider").innerHTML=HERO.map((h,i)=>`<figure class="slide${i?"":" on"}" ${i?'aria-hidden="true"':""}>${img(h[0],900,h[1]+" (illustrative stock photo)").replace('loading="lazy"',i?'loading="lazy"':'')}<figcaption>${h[1]} · illustrative</figcaption></figure>`).join("")+`<div class="sl-ctl"><button aria-label="Previous slide" id="sp">‹</button><button aria-label="Next slide" id="sn">›</button></div>`;
+$("#aboutPhotos").innerHTML=img("1523050854058-8df90110c9f1",800,"Students on a school campus (illustrative stock photo)","a")+img("1497633762265-9d179a990aa6",500,"Books and learning (illustrative stock photo)","b");
+$("#mission").innerHTML=MISSION.map(m=>`<li><svg viewBox="0 0 24 24" aria-hidden="true" stroke-linecap="round" stroke-linejoin="round"><path d="${m[1]}"/></svg><p>${m[0]}</p></li>`).join("");
+$("#stages").innerHTML=STAGES.map(s=>`<article class="stage reveal"><div class="n">${s[0]}</div><div><h3>${s[1]}</h3><p>${s[2]}</p></div>${img(s[3],600,s[1]+" learning (illustrative stock photo)")}</article>`).join("");
+$("#facGrid").innerHTML=FAC.map(f=>`<article class="f" tabindex="0">${img(f[2],800,f[0].replace(/&amp;/g,"&")+" (illustrative stock photo)")}<div class="cap"><h3>${f[0]}</h3><p>${f[1]}</p></div></article>`).join("");
+$("#whyList").innerHTML=WHY.map((w,i)=>`<div><b>0${i+1}</b><div><h3>${w[0]}</h3><p>${w[1]}</p></div></div>`).join("");
+$$("img[data-img]").forEach(i=>{i.src=U(i.dataset.img,i.dataset.w)});
+$("#masonry").innerHTML=IMGS.map((g,i)=>`<button class="g ${g[1]}" data-cat="${g[0]}" data-i="${i}" aria-label="Open image: ${g[3]}">${img(g[2],700,g[3]+" (illustrative stock photo)")}<span>${g[0]}</span></button>`).join("");
+$("#newsGrid").innerHTML=NEWS.map((n,i)=>`<article class="nw reveal">${img(n[2],700,n[0])}<div><span class="tag">Illustrative</span><h3>${n[0]}</h3><p>${n[1]}</p><p class="extra" id="ex${i}">Full details will appear here once verified information is provided by the school.</p><button class="more" aria-expanded="false" aria-controls="ex${i}">Read more</button></div></article>`).join("");
+$("#yr").textContent=new Date().getFullYear();
+/* ---------- Header, menu ---------- */
+const hdr=$("#hdr"),burger=$("#burger"),menu=$("#menu"),scrim=$("#scrim"),topBtn=$("#top");
+const setMenu=o=>{menu.classList.toggle("open",o);scrim.classList.toggle("on",o);burger.setAttribute("aria-expanded",o);burger.setAttribute("aria-label",o?"Close menu":"Open menu")};
+burger.onclick=()=>setMenu(!menu.classList.contains("open"));
+scrim.onclick=()=>setMenu(false);
+$$("a",menu).forEach(a=>a.addEventListener("click",()=>setMenu(false)));
+addEventListener("scroll",()=>{hdr.classList.toggle("stuck",scrollY>10);topBtn.classList.toggle("on",scrollY>700)},{passive:true});
+topBtn.onclick=()=>scrollTo({top:0,behavior:"smooth"});
+/* active nav */
+const links=$$(".lnk"),secs=["home","about","academics","facilities","gallery","admissions","contact"].map(id=>document.getElementById(id));
+const spy=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(l=>l.classList.toggle("active",l.getAttribute("href")==="#"+e.target.id))}),{rootMargin:"-45% 0px -50% 0px"});
+secs.forEach(s=>spy.observe(s));
+/* reveal */
+const rv=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");rv.unobserve(e.target)}}),{threshold:.12});
+$$(".reveal").forEach(r=>rv.observe(r));
+/* ---------- Hero slider ---------- */
+const slides=$$(".slide");let si=0,timer;
+const go=n=>{slides[si].classList.remove("on");slides[si].setAttribute("aria-hidden","true");si=(n+slides.length)%slides.length;slides[si].classList.add("on");slides[si].removeAttribute("aria-hidden")};
+const play=()=>{clearInterval(timer);if(!matchMedia("(prefers-reduced-motion:reduce)").matches)timer=setInterval(()=>go(si+1),5500)};
+$("#sp").onclick=()=>{go(si-1);play()};$("#sn").onclick=()=>{go(si+1);play()};play();
+/* ---------- Gallery ---------- */
+const cats=["All",...new Set(IMGS.map(g=>g[0]))];
+$("#filters").innerHTML=cats.map((c,i)=>`<button aria-pressed="${i===0}" data-c="${c}">${c}</button>`).join("");
+$("#filters").onclick=e=>{const b=e.target.closest("button");if(!b)return;$$("#filters button").forEach(x=>x.setAttribute("aria-pressed",x===b));$$(".g").forEach(g=>g.hidden=b.dataset.c!=="All"&&g.dataset.cat!==b.dataset.c)};
+const lb=$("#lb");let cur=0,opener=null;
+const vis=()=>$$(".g").filter(g=>!g.hidden);
+const show=i=>{const v=vis();cur=(i+v.length)%v.length;const g=v[cur],d=IMGS[g.dataset.i];$("#lbImg").src=U(d[2],1400);$("#lbImg").alt=d[3]+" (illustrative stock photo)";$("#lbCap").textContent=d[3]+" · "+d[0]};
+const closeLb=()=>{lb.classList.remove("open");document.body.style.overflow="";opener&&opener.focus()};
+$("#masonry").onclick=e=>{const g=e.target.closest(".g");if(!g)return;opener=g;show(vis().indexOf(g));lb.classList.add("open");document.body.style.overflow="hidden";$(".x",lb).focus()};
+$(".x",lb).onclick=closeLb;$(".pv",lb).onclick=()=>show(cur-1);$(".nx",lb).onclick=()=>show(cur+1);
+lb.onclick=e=>{if(e.target===lb)closeLb()};
+addEventListener("keydown",e=>{
+ if(e.key==="Escape"){if(lb.classList.contains("open"))closeLb();setMenu(false)}
+ if(lb.classList.contains("open")){if(e.key==="ArrowLeft")show(cur-1);if(e.key==="ArrowRight")show(cur+1)}
+});
+/* ---------- FAQ + news ---------- */
+$$(".qa button").forEach(b=>b.onclick=()=>b.setAttribute("aria-expanded",b.getAttribute("aria-expanded")!=="true"));
+$$(".more").forEach(b=>b.onclick=()=>{const x=document.getElementById(b.getAttribute("aria-controls")),o=x.classList.toggle("on");b.setAttribute("aria-expanded",o);b.textContent=o?"Show less":"Read more"});
+/* ---------- Forms (validation + mailto fallback; no backend) ---------- */
+const EMAIL=/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/,PHONE=/^(?:\+91[\s-]?|0)?[6-9]\d{9}$/;
+function bind(form,rules,okBox,subject,compose){
+ form.addEventListener("submit",e=>{
+  e.preventDefault();let ok=true,first=null;
+  rules.forEach(([id,test])=>{const el=document.getElementById(id),bad=!test(el.value.trim());el.closest(".fld").classList.toggle("bad",bad);el.setAttribute("aria-invalid",bad);if(bad){ok=false;first=first||el}});
+  if(!ok){first.focus();okBox.classList.remove("on");return}
+  location.href=`mailto:contact@kvn.edu.in?subject=${encodeURIComponent(subject(form))}&body=${encodeURIComponent(compose())}`;
+  okBox.textContent="Your details are valid. Your email app should now open with a pre-filled message to the school. Nothing has been sent until you press Send there. (This page has no server; direct delivery needs a backend integration.)";
+  okBox.classList.add("on");
+ });
+ form.addEventListener("input",e=>{const f=e.target.closest(".fld");f&&f.classList.remove("bad")});
+}
+const v=id=>document.getElementById(id).value.trim(),req=s=>s.length>1;
+bind($("#admForm"),[["pn",req],["sn",req],["ph",s=>PHONE.test(s.replace(/\s+/g," "))],["em",s=>EMAIL.test(s)],["cl",s=>!!s]],$("#admOk"),()=>"Admission enquiry: "+v("sn"),
+ ()=>`Parent/Guardian: ${v("pn")}\nStudent: ${v("sn")}\nPhone: ${v("ph")}\nEmail: ${v("em")}\nClass: ${v("cl")}\nMessage: ${v("ms")}`);
+bind($("#conForm"),[["cn",req],["ce",s=>EMAIL.test(s)],["cs",req],["cm",req]],$("#conOk"),()=>v("cs"),()=>`${v("cm")}\n\nFrom: ${v("cn")} (${v("ce")})`);
+})();
+</script>
+</body>
+</html>
